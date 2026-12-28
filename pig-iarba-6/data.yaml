@@ -1,0 +1,31 @@
+flip_idx:
+- 0
+- 1
+- 9
+- 10
+- 12
+- 13
+- 6
+- 11
+- 14
+- 2
+- 3
+- 7
+- 4
+- 5
+- 8
+kpt_shape:
+- 15
+- 3
+names:
+- pig
+nc: 1
+roboflow:
+  license: Private
+  project: pig-iarba
+  url: https://app.roboflow.com/mihaela-moisa/pig-iarba/6
+  version: 6
+  workspace: mihaela-moisa
+test: ../test/images
+train: ../train/images
+val: ../valid/images
